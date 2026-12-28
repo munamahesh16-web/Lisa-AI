@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Lisa AI (Moon Jarvis) uses Accessibility ONLY when you explicitly ask it to read visible screen text, scroll, enter text, navigate (Home/Back/Recents), or tap an authorized button. It never captures screens or performs actions secretly.</string>
+</resources>
